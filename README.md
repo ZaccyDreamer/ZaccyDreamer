@@ -100,6 +100,12 @@ Just Interested in software, electronics and how control systems come  together 
 
 <p align="center"><sub>My Focus areas reflect coursework, project work and active learning; they are not professional certifications or proficiency ratings.</sub></p>
 
+## 🔧 Hardware & Embedded Systems
+
+### Custom PCB Design
+
+![My PCB](<img width="1254" height="1254" alt="LOGO AND FAVICON" src="https://github.com/user-attachments/assets/40f1f751-f084-4bc1-818f-8e50b3b4308d" />
+)
 ---
 
 <h2 align="center">🎓 ED; LEADERSHIP</h2>
