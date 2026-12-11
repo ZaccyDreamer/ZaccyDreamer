@@ -104,9 +104,7 @@ Just Interested in software, electronics and how control systems come  together 
 
 ### Custom PCB Design
 
-![My PCB](<img width="1254" height="1254" alt="LOGO AND FAVICON" src="https://github.com/user-attachments/assets/40f1f751-f084-4bc1-818f-8e50b3b4308d" />
-)
----
+![My PCB](LOGO AND FAVICON.jpeng)
 
 <h2 align="center">🎓 ED; LEADERSHIP</h2>
 
